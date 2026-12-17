@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilim Market — Privacy &amp; Terms</title>
+<style>
+  :root{
+    --emerald:#0B4A3E;
+    --gold:#D4B26A;
+    --gold-text:#8C6A1C;
+    --bg:#FBF9F4;
+    --card:#FFFFFF;
+    --text:#20302C;
+    --muted:#5b6b66;
+    --border:#E4DCC9;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--emerald);
+    color:var(--text);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height:1.6;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    width:100%;
+    max-width:480px;
+    margin:0 auto;
+    padding:2rem 1.25rem;
+  }
+  .monogram{
+    width:72px;height:72px;border-radius:50%;
+    border:2px solid var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 1rem;
+    font-weight:bold;font-size:1.6rem;color:var(--gold);
+    font-family: Georgia, serif;
+    background:rgba(255,255,255,0.03);
+  }
+  h1{
+    text-align:center;
+    color:var(--gold);
+    font-size:1.5rem;
+    letter-spacing:0.03em;
+    margin:0 0 0.25rem;
+  }
+  .sub{
+    text-align:center;
+    color:#E7D9B8;
+    font-size:0.95rem;
+    margin-bottom:2rem;
+  }
+  .card{
+    background:var(--card);
+    border-radius:12px;
+    padding:1.5rem;
+    box-shadow:0 8px 24px rgba(0,0,0,0.18);
+  }
+  .lang-label{
+    font-size:0.8rem;
+    text-transform:uppercase;
+    letter-spacing:0.08em;
+    color:var(--muted);
+    margin:0 0 0.6rem;
+  }
+  .lang-label:not(:first-child){
+    margin-top:1.5rem;
+  }
+  a.linkbtn{
+    display:block;
+    text-decoration:none;
+    color:var(--emerald);
+    background:#FBF3DF;
+    border:1px solid var(--border);
+    border-left:4px solid var(--gold);
+    border-radius:8px;
+    padding:0.85rem 1rem;
+    margin-bottom:0.6rem;
+    font-size:1.02rem;
+    transition:background 0.15s ease;
+  }
+  a.linkbtn:hover{
+    background:#F6EACB;
+  }
+  a.linkbtn span{
+    display:block;
+    font-size:0.78rem;
+    color:var(--gold-text);
+    margin-top:0.15rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  footer{
+    text-align:center;
+    margin-top:1.75rem;
+    color:#B9C7C2;
+    font-size:0.78rem;
+  }
+  footer a{color:var(--gold);}
+  @media (max-width:420px){
+    .wrap{padding:1.25rem 1rem;}
+    .card{padding:1.1rem;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="monogram">BM</div>
+  <h1>Bilim Market</h1>
+  <p class="sub">Кыргызча / Русский</p>
+
+  <div class="card">
+    <p class="lang-label">Русский</p>
+    <a class="linkbtn" href="privacy-ru.html">Политика конфиденциальности
+      <span>Privacy Policy</span>
+    </a>
+    <a class="linkbtn" href="terms-ru.html">Условия использования
+      <span>Terms of Use</span>
+    </a>
+
+    <p class="lang-label">Кыргызча</p>
+    <a class="linkbtn" href="privacy-ky.html">Купуялуулук саясаты
+      <span>Privacy Policy</span>
+    </a>
+    <a class="linkbtn" href="terms-ky.html">Колдонуу шарттары
+      <span>Terms of Use</span>
+    </a>
+  </div>
+
+  <footer>
+    Bilim Market &middot; <a href="mailto:ksulaimanov.dev@gmail.com">ksulaimanov.dev@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
