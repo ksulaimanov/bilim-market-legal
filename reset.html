@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Bilim Market</title>
+<style>
+  *{box-sizing:border-box;}
+  body{
+    margin:0;min-height:100vh;padding:1.5rem 1rem;
+    display:flex;align-items:center;justify-content:center;
+    background:#F8F1E7;color:#20302C;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    line-height:1.5;
+  }
+  .card{width:100%;max-width:440px;background:#FFF;border-radius:20px;padding:1.75rem 1.5rem;}
+  h1{margin:0 0 1rem;font-size:1.3rem;color:#035A4A;}
+  p{margin:0 0 0.35rem;}
+  p.ru{color:#5B6B66;margin-bottom:1.25rem;}
+  a.open{
+    display:block;padding:1rem;margin-bottom:1.25rem;border-radius:14px;
+    background:#035A4A;color:#FFF;font-weight:bold;text-align:center;text-decoration:none;
+  }
+  [hidden]{display:none;}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Bilim Market</h1>
+
+  <div id="ready" hidden>
+    <p>Жаңы сырсөз коюу үчүн колдонмону ачыңыз.</p>
+    <p class="ru" lang="ru">Откройте приложение, чтобы задать новый пароль.</p>
+    <a class="open" id="open" href="#">Колдонмону ачуу / Открыть приложение</a>
+    <p>Ачылган жокпу? Колдонмодогу «Жаңы сырсөз» экранына ушул эле каттагы кодду жазыңыз.</p>
+    <p class="ru" lang="ru">Не открылось? В приложении введите код из этого же письма на экране «Новый пароль».</p>
+  </div>
+
+  <div id="broken">
+    <p>Шилтеме толук эмес. Колдонмодо каттагы кодду жазыңыз же жаңы кат сураңыз.</p>
+    <p class="ru" lang="ru">Ссылка неполная. Введите в приложении код из письма или запросите новое письмо.</p>
+  </div>
+</div>
+<script>
+  // The token sits after "#", so the browser never sends it to this site's
+  // server. Opening the page does not use it up either: mail scanners open
+  // links before people do.
+  var token = location.hash.slice(1);
+  if (/^[A-Za-z0-9_-]{20,200}$/.test(token)) {
+    document.getElementById('open').href =
+      'kg.bilimmarket.app://reset-password?token_hash=' + token;
+    document.getElementById('ready').hidden = false;
+    document.getElementById('broken').hidden = true;
+  }
+</script>
+</body>
+</html>
